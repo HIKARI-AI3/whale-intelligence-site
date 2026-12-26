@@ -1,13 +1,13 @@
 {
-  "collectedAt": "2026-12-26T06:19:05.223947+00:00",
+  "collectedAt": "2026-12-26T13:29:55.965639+00:00",
   "markets": {
     "BTC": {
-      "markPx": "48928.0",
-      "openInterest": "48481.33458"
+      "markPx": "49328.0",
+      "openInterest": "49764.89014"
     },
     "ETH": {
-      "markPx": "1558.2",
-      "openInterest": "650558.839"
+      "markPx": "1576.6",
+      "openInterest": "655885.2674000012"
     }
   },
   "walletCount": 0,
@@ -15,20 +15,20 @@
   "highlights": [
     {
       "title": "BTC 価格 前回比",
-      "detail": "-1.04%"
+      "detail": "+0.82%"
     },
     {
       "title": "BTC 建玉数量 前回比",
-      "detail": "-2.93%"
+      "detail": "+2.65%"
     },
     {
       "title": "ETH 価格 前回比",
-      "detail": "-1.09%"
+      "detail": "+1.18%"
     },
     {
       "title": "ETH 建玉数量 前回比",
-      "detail": "-0.58%"
+      "detail": "+0.82%"
     }
   ],
-  "previousAt": "2026-12-25T18:52:37.684659+00:00"
+  "previousAt": "2026-12-26T06:19:05.223947+00:00"
 }

@@ -1,20 +1,20 @@
 {
-  "collectedAt": "2026-12-28T23:03:27.428621+00:00",
+  "collectedAt": "2026-12-29T07:45:55.514732+00:00",
   "trackedWallets": 100,
   "successfulWallets": 100,
   "failedWallets": 0,
   "aggregates": {
     "BTC": {
-      "longWallets": 8,
-      "shortWallets": 18,
-      "longNotionalUsd": 251779812.14,
-      "shortNotionalUsd": 401520231.35
+      "longWallets": 9,
+      "shortWallets": 16,
+      "longNotionalUsd": 268570773.93,
+      "shortNotionalUsd": 393937626.89
     },
     "ETH": {
-      "longWallets": 7,
-      "shortWallets": 13,
-      "longNotionalUsd": 15667010.21,
-      "shortNotionalUsd": 141486309.56
+      "longWallets": 3,
+      "shortWallets": 14,
+      "longNotionalUsd": 4423694.32,
+      "shortNotionalUsd": 135238184.79
     }
   },
   "methodology": "40 highest account value, 40 highest positive monthly PnL, 20 highest positive daily volume; deduplicated Hyperliquid public leaderboard addresses.",
